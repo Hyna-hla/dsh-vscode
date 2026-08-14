@@ -1,0 +1,11 @@
+{
+  "name": "dsh-vscode",
+  "description": "Open files, folders, and diff views in the local Visual Studio Code",
+  "version": "1.0.0",
+  "entry": {
+    "name": "dsh-vscode",
+    "inject": [
+      "tools"
+    ]
+  }
+}
